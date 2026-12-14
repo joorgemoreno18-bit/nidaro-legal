@@ -68,8 +68,8 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right
 <p>Esta política explica qué datos trata la app, dónde se guardan y quién más interviene.</p>
 <h2>En pocas palabras</h2>
 <ul>
-<li>Nidaro no tiene cuentas ni servidor propio. Tus cajas, prendas, fotos y tandas se guardan <strong>solo en tu iPhone</strong>. Yo no puedo verlas.
-</li><li>No hay publicidad, ni analítica, ni rastreo entre apps. El único informe de errores que sale del iPhone es el que adjunta el sistema de actualizaciones de Expo si la app se cerró por un fallo grave (ver «Actualizaciones de la app»).
+<li>Nidaro no tiene cuentas ni servidor propio. Tus cajas, prendas, fotos y tandas se guardan <strong>en tu iPhone</strong> y no se suben a ningún servidor de Nidaro. Yo no puedo verlas.
+</li><li>No hay publicidad, ni rastreo entre apps, ni venta de datos, ni SDK de analítica. Sí hay estadísticas técnicas de terceros: Expo mide el uso de las actualizaciones con un identificador aleatorio de instalación y RevenueCat me muestra estadísticas de ventas. Si la app se cierra por un fallo grave, Expo recibe el texto de ese error, que podría incluir algún dato de la app (ver «Actualizaciones de la app»).
 </li><li>Si compras el desbloqueo, el pago lo cobra Apple. RevenueCat comprueba la compra con un identificador anónimo.
 </li><li>Al abrir la app, se consulta a Expo si hay una actualización de la app, y la app comprueba si hay internet con una petición vacía a Google.
 </li></ul>
@@ -80,7 +80,7 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right
 </li><li><strong>Tandas</strong>: las listas de recogida y el estado de cada prenda (pendiente, recogida o apartada).
 </li><li><strong>Preferencias</strong>: la vista de recogida que usaste la última vez, el idioma y las animaciones.
 </li></ul>
-<p>Los datos se guardan en el almacenamiento interno de la app y las fotos en la carpeta de documentos de la app. <strong>Nada de esto se envía a ningún servidor</strong>: ni al mío ni al de terceros.</p>
+<p>Los datos se guardan en el almacenamiento interno de la app y las fotos en la carpeta de documentos de la app. La app no sube este contenido a ningún servidor, ni mío ni de terceros. Las únicas excepciones posibles son la copia de seguridad de iOS (si la tienes activada) y el texto de un error grave que se envía a Expo, que podría citar algún dato, como el nombre de una prenda (ver «Actualizaciones de la app»).</p>
 <h2>La cámara</h2>
 <p>La app pide acceso a la cámara solo para fotografiar las prendas que guardas. No usa el micrófono, no abre tu fototeca y no guarda las fotos en la app Fotos: cada foto se copia en la carpeta de la app. Puedes retirar el permiso cuando quieras en <strong>Ajustes de iOS → Nidaro → Cámara</strong>.</p>
 <h2>Copia de seguridad de iCloud</h2>
@@ -89,7 +89,7 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right
 <p>Puedes preparar dos tandas gratis. Para preparar más, Nidaro ofrece un <strong>desbloqueo de pago único</strong> (una compra no consumible: sin suscripción ni renovaciones).</p>
 <ul>
 <li><strong>Apple</strong> cobra el pago con tu cuenta del App Store. Yo nunca recibo tu nombre, tu correo, tu Apple ID ni los datos de tu tarjeta.
-</li><li><strong>RevenueCat, Inc.</strong> (Estados Unidos) gestiona la compra por encargo mío: comprueba con Apple que es válida, guarda que tienes el desbloqueo y permite <strong>restaurar la compra</strong> desde la pantalla de desbloqueo. Cuando abres la app, su componente consulta la oferta y si ya tienes el desbloqueo. Para ello trata:
+</li><li><strong>RevenueCat, Inc.</strong> (Estados Unidos) gestiona la compra por encargo mío: comprueba con Apple que es válida, guarda que tienes el desbloqueo, me muestra estadísticas de ventas a partir del historial de compras y permite <strong>restaurar la compra</strong> desde la pantalla de desbloqueo. Cuando abres la app, su componente consulta la oferta y si ya tienes el desbloqueo. Para ello trata:
 <ul>
 <li>un <strong>identificador anónimo</strong> que crea RevenueCat en tu iPhone, sin relación con tu nombre ni tu correo;
 </li><li>los <strong>datos de la compra</strong> que facilita Apple (producto, fecha, identificador de la transacción, precio, moneda y país de la tienda);
@@ -99,7 +99,7 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right
 </li><li>RevenueCat trata estos datos en Estados Unidos y declara aplicar las garantías del RGPD para esas transferencias. Detalles en la <a href="https://www.revenuecat.com/privacy">política de privacidad de RevenueCat</a>.
 </li></ul>
 <h2>Actualizaciones de la app</h2>
-<p>Al abrir la app, se consulta al servicio de actualizaciones de <strong>Expo</strong> (650 Industries, Inc., Estados Unidos) si hay una versión corregida de la app. Esa consulta envía datos técnicos: plataforma, versión de la app, canal de actualización, los identificadores de la versión instalada y de las actualizaciones que no llegaron a arrancar, un identificador aleatorio de la instalación que crea la propia app y la dirección IP.</p>
+<p>Al abrir la app, se consulta al servicio de actualizaciones de <strong>Expo</strong> (650 Industries, Inc., Estados Unidos) si hay una versión corregida de la app. Esa consulta envía datos técnicos: plataforma, versión de la app, canal de actualización, los identificadores de la versión instalada y de las actualizaciones que no llegaron a arrancar, un identificador aleatorio de la instalación que crea la propia app (no se deriva del hardware ni de ninguna cuenta) y la dirección IP. Expo usa ese identificador para servir la actualización correcta y también para medir el uso de las actualizaciones (por ejemplo, cuántas instalaciones han recibido cada una); no lo vincula a tu identidad.</p>
 <p>Si la última vez la app se cerró por un <strong>error grave</strong>, la consulta siguiente adjunta además el texto técnico de ese error (como máximo 1.024 caracteres), para que Expo no vuelva a servir una actualización defectuosa y yo pueda corregirla. Es un mensaje de programación (qué falló y dónde en el código); no incluye a propósito tus cajas, prendas ni fotos, aunque un mensaje de error podría citar algún dato que la app estaba manejando en ese momento, como el nombre de una prenda. La base legal es el interés legítimo en corregir errores y mantener la app segura. Más información en la <a href="https://expo.dev/privacy">política de privacidad de Expo</a>.</p>
 <h2>Otras funciones del iPhone que usa la app</h2>
 <ul>
@@ -107,7 +107,7 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right
 </li><li><strong>Estado de la conexión</strong>: para avisarte cuando no hay internet, la app pregunta al sistema si hay red y, cuando la hay, hace una petición vacía a clients3.google.com/generate_204, un servicio de <strong>Google LLC</strong> (Estados Unidos) que solo responde «hay conexión». La petición no lleva datos tuyos ni de la app, pero Google recibe, como en cualquier conexión, la dirección IP y datos técnicos del dispositivo (versión de iOS). Se repite cada cierto tiempo mientras la app está abierta y cuando cambia la red. La base legal es el interés legítimo en avisarte de que estás sin conexión. Más información en la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.
 </li></ul>
 <h2>Lo que Nidaro no hace</h2>
-<p>No vendo ni cedo datos, no hay publicidad, no hay analítica, no hay más informes de errores que el descrito en «Actualizaciones de la app», no se te rastrea entre apps o webs de otras empresas y no se crean perfiles.</p>
+<p>No vendo ni cedo datos, no hay publicidad, no hay SDK de analítica ni más estadísticas que las técnicas descritas de Expo y RevenueCat, no hay más informes de errores que el descrito en «Actualizaciones de la app», no se te rastrea entre apps o webs de otras empresas y no se crean perfiles.</p>
 <h2>Cuánto tiempo se guardan y cómo borrarlos</h2>
 <ul>
 <li>Tus datos se quedan en el iPhone hasta que los borras.
@@ -117,9 +117,9 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right
 </li><li>RevenueCat, Expo y Google conservan sus datos según sus propias políticas. Si quieres pedir que se borren los datos de tu compra en RevenueCat, escríbeme e intentaré localizarla contigo (por ejemplo, con el número de pedido del recibo de Apple).
 </li></ul>
 <h2>Tus derechos</h2>
-<p>Tienes derecho de acceso, rectificación, supresión, oposición, limitación y portabilidad. Como tu contenido está solo en tu iPhone, puedes consultarlo, cambiarlo o borrarlo directamente. Para cualquier otra petición, escribe a <a href="mailto:joorge.moreno18@gmail.com">joorge.moreno18@gmail.com</a>. Si crees que no se han respetado tus derechos, puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
+<p>Tienes derecho de acceso, rectificación, supresión, oposición, limitación y portabilidad. Como tu contenido está guardado en tu iPhone, puedes consultarlo, cambiarlo o borrarlo directamente. Para cualquier otra petición, escribe a <a href="mailto:joorge.moreno18@gmail.com">joorge.moreno18@gmail.com</a>. Si crees que no se han respetado tus derechos, puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
 <h2>Menores</h2>
-<p>Nidaro no está dirigida a menores de 14 años. Es la edad a partir de la cual la ley española (artículo 7 de la Ley Orgánica 3/2018) permite consentir por uno mismo el tratamiento de datos; aunque tu contenido no sale del iPhone, la compra, las actualizaciones y la comprobación de conexión implican datos técnicos que tratan RevenueCat, Expo y Google. Las compras de menores están además sujetas a los controles familiares de Apple.</p>
+<p>Nidaro no está dirigida a menores de 14 años. Es la edad a partir de la cual la ley española (artículo 7 de la Ley Orgánica 3/2018) permite consentir por uno mismo el tratamiento de datos; aunque tu contenido se guarda en el iPhone, la compra, las actualizaciones y la comprobación de conexión implican datos técnicos que tratan RevenueCat, Expo y Google. Las compras de menores están además sujetas a los controles familiares de Apple.</p>
 <h2>Seguridad</h2>
 <p>Tus datos quedan protegidos por la seguridad de iOS, que cifra el contenido del iPhone cuando está bloqueado con código. Las conexiones con Apple, RevenueCat, Expo y Google van cifradas (HTTPS).</p>
 <h2>Cambios</h2>
