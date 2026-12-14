@@ -69,9 +69,9 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right
 <h2>In short</h2>
 <ul>
 <li>Nidaro has no accounts and no server of its own. Your boxes, garments, photos and batches are stored <strong>only on your iPhone</strong>. I cannot see them.
-</li><li>There is no advertising, no analytics, no error reports leaving the iPhone and no tracking across apps.
+</li><li>There is no advertising, no analytics and no tracking across apps. The only error report that leaves the iPhone is the one Expo's update system attaches if the app closed because of a serious crash (see «App updates»).
 </li><li>If you buy the unlock, Apple takes the payment. RevenueCat checks the purchase using an anonymous identifier.
-</li><li>When you open the app, Expo is asked whether an app update is available.
+</li><li>When you open the app, Expo is asked whether an app update is available, and the app checks for internet access with an empty request to Google.
 </li></ul>
 <h2>What is stored on your iPhone</h2>
 <ul>
@@ -99,28 +99,29 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right
 </li><li>RevenueCat processes this data in the United States and states that it applies the GDPR safeguards for those transfers. Details in <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.
 </li></ul>
 <h2>App updates</h2>
-<p>When you open the app, <strong>Expo</strong>'s update service (650 Industries, Inc., United States) is asked whether a fixed version of the app is available. That request sends technical data: platform, app version, update channel, a random installation identifier created by the app itself and the IP address. It does not send your boxes, garments or photos. The legal basis is the legitimate interest in fixing bugs and keeping the app secure. More in <a href="https://expo.dev/privacy">Expo's privacy policy</a>.</p>
+<p>When you open the app, <strong>Expo</strong>'s update service (650 Industries, Inc., United States) is asked whether a fixed version of the app is available. That request sends technical data: platform, app version, update channel, the identifiers of the installed version and of any updates that failed to start, a random installation identifier created by the app itself and the IP address.</p>
+<p>If the app last closed because of a <strong>serious error</strong>, the next request also attaches the technical text of that error (at most 1,024 characters), so that Expo stops serving a faulty update and I can fix it. It is a programming message (what failed and where in the code); it does not deliberately include your boxes, garments or photos, although an error message could quote some data the app was handling at that moment, such as a garment's name. The legal basis is the legitimate interest in fixing bugs and keeping the app secure. More in <a href="https://expo.dev/privacy">Expo's privacy policy</a>.</p>
 <h2>Other iPhone features the app uses</h2>
 <ul>
 <li><strong>Ratings</strong>: after you complete your second batch, the app may ask iOS to show the App Store rating prompt. Apple decides whether to show it and Nidaro does not receive your rating.
-</li><li><strong>Connection status</strong>: the app asks the system whether there is an internet connection, to tell you when there is none. It sends nothing.
+</li><li><strong>Connection status</strong>: to tell you when you are offline, the app asks the system whether there is a network and, when there is, makes an empty request to clients3.google.com/generate_204, a service of <strong>Google LLC</strong> (United States) that only answers «connected». The request carries no data about you or the app, but, as with any connection, Google receives the IP address and technical device data (iOS version). It repeats from time to time while the app is open and when the network changes. The legal basis is the legitimate interest in telling you that you are offline. More in <a href="https://policies.google.com/privacy">Google's privacy policy</a>.
 </li></ul>
 <h2>What Nidaro does not do</h2>
-<p>I do not sell or share data, there is no advertising, no analytics or error reports sent off the iPhone, you are not tracked across other companies' apps or websites and no profiles are built.</p>
+<p>I do not sell or share data, there is no advertising, no analytics, no error reports other than the one described in «App updates», you are not tracked across other companies' apps or websites and no profiles are built.</p>
 <h2>How long data is kept and how to delete it</h2>
 <ul>
 <li>Your data stays on the iPhone until you delete it.
 </li><li>Inside the app you can <strong>delete a box</strong> (the garments still in it and their photos are deleted with it) and undo a photo right after taking it.
 </li><li>The app <strong>has no option to delete all data at once</strong>. To delete everything, <strong>delete the app</strong> from your iPhone: iOS removes its data and photos. If you have backups, the data remains in them until those backups are deleted or replaced (in iCloud: iOS Settings → your name → iCloud → Manage Storage → Backups).
 </li><li>Deleting the app does not cancel the purchase: it stays linked to your Apple account and you can restore it.
-</li><li>RevenueCat and Expo keep their data according to their own policies. If you want the data about your purchase deleted at RevenueCat, write to me and I will try to find it with you (for example, using the order ID on your Apple receipt).
+</li><li>RevenueCat, Expo and Google keep their data according to their own policies. If you want the data about your purchase deleted at RevenueCat, write to me and I will try to find it with you (for example, using the order ID on your Apple receipt).
 </li></ul>
 <h2>Your rights</h2>
 <p>You have the right of access, rectification, erasure, objection, restriction and portability. Since your content is only on your iPhone, you can view, change or delete it directly. For any other request, write to <a href="mailto:joorge.moreno18@gmail.com">joorge.moreno18@gmail.com</a>. If you believe your rights have not been respected, you can complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es">AEPD</a>) or to the authority in your country.</p>
 <h2>Children</h2>
-<p>Nidaro is not directed at children under 14. That is the age from which Spanish law (Article 7 of Organic Law 3/2018) allows people to consent to data processing themselves; although your content never leaves the iPhone, purchases and updates involve technical data processed by RevenueCat and Expo. Purchases by minors are also subject to Apple's family controls.</p>
+<p>Nidaro is not directed at children under 14. That is the age from which Spanish law (Article 7 of Organic Law 3/2018) allows people to consent to data processing themselves; although your content never leaves the iPhone, purchases, updates and the connection check involve technical data processed by RevenueCat, Expo and Google. Purchases by minors are also subject to Apple's family controls.</p>
 <h2>Security</h2>
-<p>Your data is protected by iOS security, which encrypts the iPhone's content when it is locked with a passcode. Connections with Apple, RevenueCat and Expo are encrypted (HTTPS).</p>
+<p>Your data is protected by iOS security, which encrypts the iPhone's content when it is locked with a passcode. Connections with Apple, RevenueCat, Expo and Google are encrypted (HTTPS).</p>
 <h2>Changes</h2>
 <p>If this policy changes, I will publish the new version here with its update date.</p>
 <h2>Contact</h2>
